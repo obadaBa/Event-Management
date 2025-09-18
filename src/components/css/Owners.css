@@ -1,0 +1,42 @@
+.Owners{
+    height: 65%;
+    width: 100%;
+   
+    
+}
+.OwnersTitle{
+    padding-top: 30px;
+    padding-left: 30px;
+
+    font-size: 30px;
+    color: #7b85f9;
+    font-weight: 500;
+    font-family: cursive;
+    
+}
+.OwnersImg{
+    height: 90%;
+    width: 82%;
+    margin-left: 20px;
+    margin-top: 2px;
+    border: 1px black solid;
+    border-radius: 30px;
+    box-sizing: border-box;
+    display: inline-block;
+    
+    
+}
+.ImgesOwn{
+    height: 90% ;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    margin-top: 9px;
+    
+   
+    
+}
+/* .ImgesOwn::-webkit-scrollbar{
+  
+} */

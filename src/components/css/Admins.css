@@ -1,0 +1,51 @@
+.Admins{
+    height: 30%;
+    width: 100%;
+    font-size: 30px;
+    color: #7b85f9;
+    font-weight: 500;
+    font-family: cursive;
+    padding-top: 9px;
+    padding-left: 15px;
+    overflow-y: auto;
+}
+.AdminContent{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 26px;
+    margin-left: 0px;
+}
+.AdminImg{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+.AdminName{
+    font-size: 22px;
+    padding-top: 11px;
+    padding-left: 20px;
+    color: #000;
+}
+.AbminEmail{
+    font-size: 16px;
+    color: gray;
+    margin-left: 19px;
+    margin-top: 9px;
+}
+.openAdmin{
+   
+    width: 55px;
+    height: 30px;
+    align-self: center;
+    border-radius: 22px;
+    color: white;
+    background: #7b85f9;    
+    border: none;
+    transition: 1s;
+}
+.openAdmin:hover{
+    background-color:white ;
+    color:#7b85f9 ;
+    border: #7b85f9 2px solid;
+}

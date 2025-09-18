@@ -1,0 +1,131 @@
+.Card{
+   width: 30%;
+  height: 255px;
+  border-radius: 22px;
+  margin: 10px;
+  transition: 1.5s;
+  
+}
+.iconCard{
+    margin: 7px 8px;
+    padding: 10px;
+    color: white;
+    font-size: 30px;
+    font-weight: 30;
+}
+.numberCard{
+    padding-left: 20px;
+    padding-top:12px ;
+    font-size: 33px;
+    color: white;
+    font-weight: 900;
+    font-family: monospace;
+   
+
+}
+.descriptionCard{
+    margin-top: 0;
+    padding: 10px;
+    padding-left: 20px;
+    color: white;
+    font-size: 19px;
+    width: 1px;
+    font-weight: 200;
+
+}
+.firstColor{
+    background-color: #ff007b;
+}
+.secondColor{
+    background-color: #7d00b5;
+}
+.therdColor{
+    background-color: #2d62ed;
+}
+.chareCard{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 65%;
+   transform: rotate(30deg);
+  
+    color: white;
+    background: rgba(255, 255, 255, 0.301);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 20px;
+    margin-top: 12px;
+   
+
+
+}
+.Card.firstColor:hover{
+    background:white;
+    border: 0.5px #ff007b solid;
+    .descriptionCard{
+        color: #ff007b;
+    }
+    .numberCard{
+        
+        color: #ff007b;
+
+    }
+    .iconCard{
+        
+        color: #ff007b;
+    }
+    .chareCard{
+        background: rgba(128, 128, 128, 0.249);
+        
+        color: #ff007b;
+    }
+    
+   
+}
+.Card.secondColor:hover{
+    background:white;
+    border: 0.5px #7d00b5 solid;
+    .descriptionCard{
+        color: #7d00b5;
+    }
+    .numberCard{
+        
+        color: #7d00b5;
+
+    }
+    .iconCard{
+        
+        color: #7d00b5;
+    }
+    .chareCard{
+        background: rgba(128, 128, 128, 0.249);
+        
+        color: #7d00b5;
+    }
+    
+   
+}
+.Card.therdColor:hover{
+    background:white;
+    border: 0.5px #2d62ed solid;
+    .descriptionCard{
+        color: #2d62ed;
+    }
+    .numberCard{
+        
+        color: #2d62ed;
+
+    }
+    .iconCard{
+        
+        color: #2d62ed;
+    }
+    .chareCard{
+        background: rgba(128, 128, 128, 0.249);
+        
+        color: #2d62ed;
+    }
+    
+   
+}

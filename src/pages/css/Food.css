@@ -1,0 +1,905 @@
+.LocationsShowContainer{
+    width: 100%;
+    height: 100vh;
+    background: #D3DEF9;
+    display: flex;
+}
+.FoodShowPart1{
+    display: block;
+    width: 50%;
+    height: 100%;
+   
+}
+.FoodShowHeader{
+    margin-top: 5px;
+    display: flex;
+    font-size: 20px;
+    width: 27%;
+    justify-content: space-evenly;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+ 
+}
+.BackSharp{
+    margin-top: 5px;
+    font-size: 50px;
+    font-weight: bold;
+    margin-right: 25px;
+}
+.LineHeaderLocationsShow{
+    width: 90%;
+    height: 2px;
+    background-color: white;
+    margin-top: 7px;
+}
+.bodypart1{
+    display: flex;
+    height: 100%;
+    width: 100%;
+   
+  
+}
+.navFoodShow{
+    display: block;
+    height: 90%;
+    width: 9%;
+    background: white;
+    margin-top: 7px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    overflow-y: scroll;
+    white-space: nowrap;
+    scrollbar-width: none;
+   
+}
+.ContainerFoodIcon1{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #443391; 
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+}
+.ContainerFoodIcon1:hover{
+background-color: #443391;
+.contentIcon{
+    color: white;
+    
+}
+.contentIconFood{
+    color :white;
+}
+}
+.ContainerFoodIcon2{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #3e5eab;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+}
+.ContainerFoodIcon2:hover{
+    background-color: #3e5eab;
+    .IconSolidFood1{
+        color: white;
+    }
+}
+.ContainerFoodIcon3{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #1495cf;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+}
+.ContainerFoodIcon3:hover{
+    background-color: #1495cf;
+    .IconSolidFood2{
+        color: white;
+    }
+}
+.ContainerFoodIcon4{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #60b246;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+}
+.ContainerFoodIcon4:hover{
+    background-color: #60b246;
+    .IconSolidFood3{
+        color: white;
+    }
+}
+.ContainerFoodIcon5{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f88d19;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+}
+.ContainerFoodIcon5:hover{
+    background-color: #f88d19;
+    .IconSolidFood4{
+        color: white;
+    }
+}
+.ContainerFoodIcon6{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f25427;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 8px;
+    margin-top: 20px;
+}
+.ContainerFoodIcon6:hover{
+    background-color: #f25427;
+    .IconSolidFood5{
+        color: white;
+    }
+}
+.ContainerFoodIcon7{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #a71e4a;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+ 
+}
+.ContainerFoodIcon7:hover{
+    background-color:#a71e4a ;
+    .IconSolidFood6{
+        color: white;
+    }
+}
+.ContainerFoodIcon8{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.ContainerFoodIcon8:hover{
+    background-color: #7d3696;
+    .IconSolidFood7{
+        color: white;
+    }
+}
+.ContainerFoodIcon9{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f25427;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.ContainerFoodIcon9:hover{
+background-color: #f25427;
+.IconSolidFood8{
+    color: white;
+}
+}
+.ContainerFoodIcon10{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f33128;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.ContainerFoodIcon10:hover{
+    background-color:#f33128 ;
+    .IconSolidFood9{
+        color: white;
+    }
+}
+.ContainerFoodIcon11{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #a71e4a;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.ContainerFoodIcon11:hover{
+    background-color: #a71e4a;
+    .IconSolidFood10{
+        color: white;
+    }
+}
+.ContainerFoodIcon12{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+.ContainerFoodIcon12:hover{
+    background-color: #7d3696;
+    .IconSolidFood11{
+        color: white;
+    }
+}
+.contentIconFood{
+  font-size: 27px;
+  color: #443391;
+}
+.IconSolidFood1{
+    font-size: 27px;
+    color: #3e5eab;
+}
+.IconSolidFood2{
+    font-size: 22px;
+   color:  #1495cf;
+}
+.IconSolidFood3{
+    font-size: 27px;
+    color: #60b246;
+}
+.IconSolidFood4{
+    font-size: 27px;
+    color: #f88d19;
+}
+.IconSolidFood5{
+    font-size: 27px;
+    color: #f25427;
+}
+.IconSolidFood6{
+    font-size: 27px;
+   color: #a71e4a;
+}
+.IconSolidFood7{
+    font-size: 27px;
+    color: #7d3696;
+}
+.IconSolidFood8{
+    font-size: 27px;
+    color: #f25427;
+}
+.IconSolidFood9{
+    font-size: 27px;
+    color: #f33128;
+}
+.IconSolidFood10{
+    font-size: 27px;
+    color: #a71e4a;
+}
+.IconSolidFood11{
+    font-size: 27px;
+    color: #7d3696;
+}
+
+.InformationShowCardScrollFood{
+    width: 100%;
+    height: 90%;
+    overflow-y: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+   
+    
+}
+.InformationShowCardFood{
+    width: 88%;
+    height: 21%;
+    margin-left: 29px;
+    margin-top: 11px;
+    border-radius: 25px;
+    display: flex;
+    background-color: white;
+}
+.InformationShowCarFooddPart1{
+    height: 100%;
+    width: 60%;
+   display: block;
+}
+.InformationShowCardTitleFood{
+    margin-left: 18px;
+    margin-top: 8px;
+    font-size: 25px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+}
+.InformationShowCardContntFood{
+    margin-left: 18px;
+    margin-top: 8px;
+    display: flex;
+    font-size: 20px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: gray;
+}
+
+.TimeOpen{
+    color: rgb(36, 240, 36);
+    margin-left: 5px;
+}
+.TimeClosed{
+    margin-left: 5px;
+    color: red;
+}
+.InformationShowCardFoodPart2{
+    height: 100%;
+    width: 45%;
+    position: relative;
+   
+}
+.mrl40Food{
+    margin-right: px;
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    top: 8px;
+    right: 16px;
+    font-size: 12px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+   color: gray;
+
+}
+.ImgFoodShow{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    font-size: 20px;
+}
+.count{
+    position: absolute;
+    width: 29%;
+    height: 13%;
+    border-radius: 10px;
+    background-color: white;
+    top: 7px;
+    right: 10px;
+    display: flex;
+    
+}
+.countContent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 13px;
+}
+.RiGroupLine{
+    margin-right: 4px;
+    margin-left: 4px;
+}
+
+
+.FoodShowPart2First{
+    width: 50%;
+    height: 100%;
+    margin-left: 20px;
+    background-color: white;
+ border-top-left-radius: 45px;
+ border-bottom-left-radius: 35px;
+ display: block;
+}
+.ImgFoodShowPart2First{
+    height: 73%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 130px;
+}
+.TitleFoodShowPart2First{
+    margin-left: 160px;
+    margin-top: 20px;
+    font-size: 36px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    color: #7257e9;
+}
+.addContainer{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.AddFood{
+    display: flex;
+   padding: 4px 10px 4px 10px;
+    width: 68%;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 23px;
+    border-radius: 20px;
+    border: none;
+    background-color: #7257e9;
+    color: white;
+}
+.FoodCount{
+    
+    margin-right: 110px;
+    margin-left: 10px;
+}
+/* part 2 *******************************************************************************/
+.GeneralInformatoinLocationTitle{
+    margin-left: 17px;
+    margin-top: 15px;
+    font-size: 30px;
+    color: #7257e9;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+}
+.GeneralInformatoinFood{
+    height: 15%;
+    width: 93%;
+    margin-left: 18px;
+    margin-top: 0px;
+    border-radius: 25px;
+    background-color: rgba(128, 128, 128, 0.148);
+    padding-top: 10px;
+}
+.GeneralInformatoinFoodContentpart1{
+height: 100%;
+display: block;
+}
+.mf{
+    margin-left: 10px;
+    color: gray;
+   
+}
+.sz{
+    font-size: 30px;
+}
+.GeneralInformatoinFoodContentpart1Governote{
+    display: flex;
+     margin-left: 20px;
+     font-size: 25px;
+     margin-top: 10px;
+     font-family: "Oleo Script", system-ui;
+     font-weight: bold;
+     font-style: normal;
+   
+     
+}
+.xp{
+    display: flex;
+    
+}
+.xpFlex{
+    width: 100%;
+    margin-left: 25px;
+    margin-top: 10px;
+    font-size: 25px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    justify-content: space-evenly;
+}
+
+
+.DetailsLocationFirst{
+    display: block;
+    width: 100%;
+    height: 30%;
+    
+}
+.Edait{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.BtnEdait{
+    margin-right: 40px;
+    width: 90px;
+    height: 30px;
+    border-radius: 16px;
+    font-size: 18px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+}
+.DetailsInformatoinLocationTitle{
+    margin-top: 10px;
+    margin-left:17px;
+    font-size: 30px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: #7257e9;
+}
+.DetalsContentFood{
+    display: flex;
+    width: 100%;
+    height: 90%;
+    justify-content: space-evenly;
+   
+}
+.DetalsFile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 35%;
+  
+}
+.BsPersonVcardFill{
+    font-size: 48px;
+    color: blue;
+    margin-top: 17px;
+}
+.description{
+    margin-top: 15px;
+    font-size: 25px;
+font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: gray;
+  width: 100%;
+  display: block;
+  overflow-x: scroll;
+  white-space: nowrap;
+    scrollbar-width: none;
+    text-align: center;
+   
+
+}
+.TitleFileFood{
+    font-size: 30px;
+    margin-top: 10px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: #4a4b5e;
+  display: block;
+}
+.lineDetals{
+    height: 75%;
+    width: 4px;
+    background-color: rgba(128, 128, 128, 0.249);
+    margin-left: 6px;
+}
+.mt{
+    margin-top: 0px;
+}
+.StaticInformationFood{
+    height: 30%;
+    width: 100%;
+    display: block;
+}
+.FoodDate{
+    display: flex;
+    width: 90%;
+    height: 26%;
+    margin-top: 17px;
+    margin-left: 30px;
+    border-radius: 12px;
+    background-color: #D0D9FD;
+}
+.smallScuewer{
+    display: flex;
+    background-color: #4d74d65c;
+    height: 78%;
+    width: 16%;
+    margin-top: 7px;
+    margin-left: 10px;
+    border-radius: 12px;
+   
+}
+    
+.RiFilePaper2Fill{
+margin-top: 9px;
+margin-left: 10px;
+font-size: 25px;
+color: #4D73D6
+;
+}
+.LineDate{
+    height: 80%;
+    width: 2.5px;
+    background-color: #4D73D6 ;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+.NumberDate{
+    font-size: 20px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: #4D73D6;
+  margin-left: 9px;
+  margin-top: 0px;
+display: block;
+}
+.martop{
+    margin-top: 0px;
+    font-size: 14px;
+    margin-left: 6px;
+}
+.FoodRegisterationDate{
+    margin-top: 7px;
+    margin-left: 18px;
+    font-size: 20px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: #4a4b5e;
+
+}
+.FoodRegisterationDateValue{
+    margin-left: 17px;
+    margin-right: 20px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: gray;
+  width: 100%;
+  white-space: pre-wrap;
+}
+
+.FoodRegisterationDateValue1{
+   width: 20%;
+   margin-left: 15px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: gray;
+  display: flex;
+  
+}
+.sale{
+    background-color: #FAEBEA ;
+    color:#FCDCDA ;
+}
+.sale2{
+    background-color:#ea7e6b6b ;
+    
+}
+
+.clickF1{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #443391; 
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+    background-color: #443391;
+    .contentIcon{
+        color: white;
+        
+    }
+}
+.clickF2{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #443391; 
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+    background-color: #443391;
+    .contentIcon{
+        color: white;
+        
+    }
+    .contentIconFood{
+        color: white;
+    }
+}
+.clickF3{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #1495cf;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+    background-color: #1495cf;
+    .IconSolidFood2{
+        color: white;
+    }
+}
+.clickF4{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #60b246;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+    background-color: #60b246;
+    .IconSolidFood3{
+        color: white;
+    }
+}
+.clickF5{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f88d19;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 8px;
+    background-color: #f88d19;
+    .IconSolidFood4{
+        color: white;
+    }
+}
+.clickF6{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f25427;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 8px;
+    margin-top: 20px;
+    background-color: #f25427;
+    .IconSolidFood5{
+        color: white;
+    } 
+}
+.clickF7{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #a71e4a;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color:#a71e4a ;
+    .IconSolidFood6{
+        color: white;
+    }  
+}
+.clickF8{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #7d3696;
+    .IconSolidFood7{
+        color: white;
+    }
+
+}
+.clickF9{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f25427;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #f25427;
+    .IconSolidFood8{
+        color: white;
+    }
+}
+.clickF10{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f33128;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color:#f33128 ;
+    .IconSolidFood9{
+        color: white;
+    }
+}
+.clickF11{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #a71e4a;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #a71e4a;
+    .IconSolidFood9{
+        color: white;
+    }
+}
+.clickF12{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #7d3696;
+    .IconSolidFood10{
+        color: white;
+    }
+}
+.clickF13{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+    margin-left: 8px;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #7d3696;
+    .IconSolidFood11{
+        color: white;
+    }
+
+}

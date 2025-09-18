@@ -1,0 +1,47 @@
+.homeContainer{
+    width: 100%;
+    height: 100vh;
+    background: #D3DEF9;
+    display: flex;
+}
+.HomeGroup1{
+    height: 100%;
+    width: 40%;
+    margin-top: 4% ;
+    margin-left: 10%;
+    
+    
+
+}
+.ContainerChart{
+    width: 100%;
+    height: 22%;
+    background: white;
+    margin-top: 25px;
+    border-radius: 20px;
+padding-top: 20px;
+}
+.CardHome{
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+}
+.HomeGroup2{
+    display: block;
+    height: 100%;
+    width: 14%;
+    margin-right: 2%;
+    margin-left: 6%;
+    
+}
+.HomeGroup3{
+    height: 100%;
+    width: 25%;
+    background: white;
+    margin-left: 45px;
+    border-top-left-radius: 10%;
+    margin-right: 0;
+}
+.apexcharts-menu-icon{
+    display: none;
+}

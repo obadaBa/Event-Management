@@ -1,0 +1,44 @@
+.Side{
+    background: white;
+    height: 100%;
+    width: 4.8%;
+    position: fixed;
+    
+    
+  
+}
+.SaidLink{
+    padding: 5px ;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100px;
+    width: 100%;
+    text-transform: uppercase;
+    writing-mode: vertical-lr;
+    text-align: center;
+    color:gray;
+    font-weight: 1000;
+    text-decoration: none;
+    transition: 2s;
+    
+}
+.SaidLink:hover{
+    background:#D3DEF9;
+   border-radius: 0px 47px 0px 47px;
+   cursor: pointer;
+}
+.SaidLink.active{
+    background:#D3DEF9;
+    border-radius: 0px 47px 0px 47px;
+    transition: 2s;
+    color: #3d42e6;
+
+}
+.LogOut{
+    margin-left: 20px;
+    margin-top: 290px;
+    font-size: 30px;
+    color: red;
+}

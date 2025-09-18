@@ -1,0 +1,370 @@
+.LocationContainer{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.153);
+    backdrop-filter: blur(10px);
+    top: 0;
+    left: 0;
+    z-index: 2;
+    opacity: 0;
+    animation: enter 2s ease-in-out 1 forwards  ;
+}
+.ContentLocation{
+    background: white;
+    height: 85%;
+    width: 75%;
+    border-radius: 50px;
+    opacity: 0;
+    animation: enter 2s ease-in-out 1 forwards  ;
+}
+@keyframes enter {
+    from{
+        opacity: 0,3;
+        }
+        to{
+         opacity: 1;
+        }
+    }
+.TitleLocationContainer{
+    display: block;
+    height: 10%;
+    width: 100%;
+    margin-top: 30px;
+}
+.TitleLocation{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.backIconLocation{
+    position: absolute;
+    left:  250px;
+    font-size: 60px;
+    color: #2d62ed;
+    font-weight:lighter;
+    padding: auto;
+}
+.LocationLine{
+    margin-top: 10px;
+    width: 100%;
+    height: 5px;
+    background: rgba(128, 128, 128, 0.171);
+}
+.backIconLocation:hover{
+    color: black;
+}
+.BodyLocation{
+    height: 90%;
+    width: 100%;
+    display: flex;
+}
+.Alepo{
+    position: absolute;
+    top: 130px;
+    left: 160px;
+    font-size: 30px;
+    transition: 1s;
+}
+
+.Alepo:hover{
+    cursor: pointer;
+    scale: 1.4;
+    color: blue;
+}
+.raqa{
+    position: absolute;
+    top: 150px;
+    left: 250px;
+    font-size: 30px;
+    transition: 1s;
+}
+.raqa:hover{
+    cursor: pointer; 
+    scale: 1.4;
+    color: blue;
+}
+.tatuos{
+    position: absolute;
+    top: 245px;
+    left: 55px;
+    font-size: 30px;
+    transition: 1s;
+
+}
+.tatuos:hover{
+    cursor: pointer;
+    scale: 1.4;
+    color: blue;
+}
+.homs{
+    position: absolute;
+    top: 290px;
+    left: 210px;
+    font-size: 30px;
+    transition: 1s;
+}
+.homs:hover{
+    cursor: pointer;
+    scale: 1.4;
+    color: blue;
+}
+.damascus{
+    position: absolute;
+    top: 360px;
+    left: 120px;
+    font-size: 30px;
+    transition: 1s;
+
+}
+.damascus:hover{
+    cursor: pointer;
+    scale: 1.4;
+    color: blue;
+}
+.daraa{
+    position: absolute;
+    top: 420px;
+    left: 66px;
+    font-size: 30px;
+    transition: 1s;
+
+}
+.daraa:hover{
+    cursor: pointer;
+    scale: 1.4;
+    color: blue;
+}
+.suwayda{
+    position: absolute;
+    top: 425px;
+    left: 112px;
+    font-size: 30px;
+    transition: 1s;
+
+}
+.suwayda:hover{
+    cursor: pointer;
+    scale: 1.4;
+    color: blue;
+}
+.TitletextLocation{
+    color: #2d62ed;
+    font-size: 45px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+    padding: auto;
+    
+
+}
+.Group1{
+    display: block;
+    height: 100%;
+    width: 50%;
+    position: relative;
+    
+    
+}
+.LocationButton{
+    position: absolute;
+    bottom: 50px;
+    right: 55px;
+    padding: 3px 35px 3px 35px;
+    border-radius: 15px;
+    border: none;
+    background: #2d63ed1f;
+    font-family: "Oleo Script", system-ui;
+    font-weight:700 ;
+    font-style: normal;
+    font-size: 20px;
+    color:#2d62ed;
+
+}
+.LocationButton:hover{
+    cursor: pointer;
+}
+.DescriptionLocation{
+    margin-top: 30px;
+    margin-left: 80px;
+    margin-bottom: 1px;
+    font-family: "Oleo Script", system-ui;
+  font-weight:700 ;
+  font-style: normal;
+   color: rgb(128, 128, 128);
+   letter-spacing: 1px;
+
+}
+.map{
+    height: 70%;
+    width: 80%;
+    margin-left: 50px;
+    position: relative;
+}
+
+.LineLocation{
+    width: 3px;
+    height: 85%;
+    background: rgba(128, 128, 128, 0.171);
+    margin-left: 0px;
+    margin-top: 40px;
+    
+}
+
+.Group2{
+    display: block;
+    height: 90%;
+    width: 50%;
+    overflow-y: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    
+}
+.LocationInformation1{
+    display: block;
+    width: 86%;
+    height: 22%;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: #2d62ed 4px solid;
+    border-radius: 39px;
+    text-align: center;
+    padding: 10px;
+}
+.LocationInformation2{
+    display: block;
+    width: 86%;
+    height: 22%;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: #725be2 4px solid;
+    border-radius: 39px;
+    text-align: center;
+    padding: 10px;
+}
+.LocationInformation3{
+    display: block;
+    width: 86%;
+    height: 22%;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: #9754d5 4px solid;
+    border-radius: 39px;
+    text-align: center;
+    padding: 10px;
+}
+.LocationInformation4{
+    display: block;
+    width: 86%;
+    height: 22%;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: #b24fc6 4px solid;
+    border-radius: 39px;
+    text-align: center;
+    padding: 10px;
+}
+.LocationInformation5{
+    display: block;
+    width: 86%;
+    height: 22%;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: #c64bb7 4px solid;
+    border-radius: 39px;
+    text-align: center;
+    padding: 10px;
+}
+.LocationInformation6{
+    display: block;
+    width: 86%;
+    height: 22%;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: #d44ba7 4px solid;
+    border-radius: 39px;
+    text-align: center;
+    padding: 10px;
+}
+.LocationInformation7{
+    display: block;
+    width: 86%;
+    height: 22%;
+    margin-left: 20px;
+    margin-top: 30px;
+    border: #dc2279 4px solid;
+    border-radius: 39px;
+    text-align: center;
+    padding: 10px;
+}
+.color1{
+    color: #2d62ed;
+}
+.color2{
+    color: #725be2;
+}
+.color3{
+    color:#9754d5;
+}
+.color4{
+    color:#b24fc6;
+}
+.color5{
+    color:#c64bb7;
+}
+.color6{
+    color:#d44ba7;
+}
+.color7{
+    color:#dc2279;
+}
+.NameLocationContainer{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.governorate{
+    font-family: "Oleo Script", system-ui;
+    font-weight:700 ;
+    font-style: normal;
+     
+     letter-spacing: 1px;
+     margin-top: 10px;
+     margin-left: 20px;
+  
+}
+.governorateName{
+    font-size: 30px;
+    font-family: "Oleo Script", system-ui;
+    font-weight:700 ;
+    font-style: normal;
+     color: rgba(128, 128, 128, 0.514);
+     letter-spacing: 1px;
+     margin-top: 10px;
+  
+}
+.Adrees{
+    font-family: "Oleo Script", system-ui;
+    font-weight:700 ;
+    font-style: normal;
+    
+     letter-spacing: 1px;
+     margin-top: 15px;
+     margin-left: 20px;
+
+}
+.AdreesName{
+    font-size: 30px;
+    font-family: "Oleo Script", system-ui;
+    font-weight:700 ;
+    font-style: normal;
+     color: rgba(128, 128, 128, 0.514);
+     letter-spacing: 1px;
+     margin-top: 10px;
+  
+}

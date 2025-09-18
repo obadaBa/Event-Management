@@ -1,0 +1,168 @@
+.creatcontainer{
+    height: 100vh;
+    width: 100vw;
+    background:linear-gradient(to right,#003973,#4096E3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.creatcontent{
+    height: 80%;
+    width: 85%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.226) 10px 10px 10px;
+    
+}
+.creatinput{
+    width: 70%;
+    align-self: self-start;
+    
+}
+.CreatTitle{
+    font-family: -moz-initial;
+    font-size: 40px;
+    font-weight: bold;
+    color: #003973;
+    padding: 120px 0px 10px 30px;
+    position: relative;
+}
+.CreatLogo{
+    padding: 100px 0px 5px 140px;
+    height: 20%;
+    width: 20%;
+}
+.creatform{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.creatimg{
+    height: 100%;
+    align-self: flex-end;
+}
+.creatinputform{
+    width: 45%;
+    height: 40%;
+    padding: 17px;
+    border-radius: 25px;
+    background: rgba(128, 128, 128, 0.171);
+    border: none;
+    display: flex;
+    margin-bottom: 15px;
+}
+.CreatLable{
+    position: relative;
+    right: 120px;
+    padding: 7px;
+    font-family: cursive;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  
+}
+.creatsubmit{
+    margin-top: 20px;
+    width: 13%;
+    padding: 7px;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, #4096E3,#003973)  ;
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 1px;
+    border: none;
+}
+.creatsubmit:hover{
+    cursor: pointer;
+   border: #4096E3 2px solid;
+   background: white;
+   color: #4096E3;
+    
+}
+.inputinline{
+    outline: 0;
+    border: 0;
+    background: transparent;
+    width: 100%;
+}
+.iconbotuncreat{
+    border: none;
+    outline: 0;
+    padding: 0 10px;
+    background: transparent;
+    font-size: 20px;
+    
+}
+.createrr{
+    margin-top: 19px;
+    background-color: rgba(255, 0, 0, 0.699);
+    padding: 10px;
+    color: white;
+    font-size: 19px;
+    font-weight: 500;
+    width: 98%;
+}
+/* media */
+@media screen and (min-width :1250px)     and      (max-width : 1290px){
+    .creatimg{
+        width: 30%;
+    }
+}
+
+@media screen and       (max-width : 1250px){
+    .creatimg{
+        display: none;
+    }
+    .CreatTitle{
+        font-size: 25px;
+    }
+    .CreatLogo{
+        margin-bottom: 50px;
+    }
+    .CreatLable{
+        right: 60px;
+    }
+    .CreatLogo{
+        padding: 100px 0px 5px 10px;
+    }
+    .creatsubmit{
+        width: 19%;
+    }
+}
+@media screen and (min-width :850px)     and      (max-width : 1240px){
+    .CreatTitle{
+        font-size: 25px;
+    }
+    .CreatLogo{
+        margin-bottom: 50px;
+    }
+    .CreatLable{
+        right: 60px;
+    }
+    .CreatLogo{
+        padding: 100px 0px 5px 10px;
+    }
+    .creatsubmit{
+        width: 19%;
+    }
+    
+}
+@media screen      and      (max-width :730px){
+
+    .CreatLogo{
+        padding: 130px 0px 5px 10px;
+        height: 30%;
+    width: 30%;
+    }
+    .creatsubmit{
+        width: 19%;
+    }
+    .CreatTitle{
+        font-size: 20px;
+    }
+}

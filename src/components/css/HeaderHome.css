@@ -1,0 +1,24 @@
+.HomeHeder{
+    display: flex;
+}
+.AdmenLogo{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.HomeTitle{
+display: block;
+}
+.HomeWelcome{
+    font-size: 70px;
+    font-weight: bold;
+    margin-left: 7px;
+    color: #252e48;
+}
+.HomeAdmenName{
+  color:   #252e48;
+    font-size: 25px;
+    font-weight: bold;
+    margin-left: 7px;
+}

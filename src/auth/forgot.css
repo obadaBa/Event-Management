@@ -1,0 +1,172 @@
+.forgotcontainer{
+    height: 100vh;
+    width: 100vw;
+    background:linear-gradient(to right,#003973,#4096E3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.forgotcontent{
+    height: 80%;
+    width: 85%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.226) 10px 10px 10px;
+}
+.forgotimg{
+    height: 100%;
+    align-self: flex-end;
+}
+.forgotinput{
+   width: 70%;
+   align-self: self-start;
+   
+}
+.forgotTitle{
+    font-family: -moz-initial;
+    font-size: 40px;
+    font-weight: bold;
+    color: #003973;
+    padding: 120px 0px 10px 30px;
+    position: relative;
+    
+}
+.forgotLogo{
+    padding: 100px 0px 50px 150px;
+    height: 20%;
+    width: 20%;
+}
+.forgotform{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 10px;
+}
+.labelforgot{
+    display: flex;
+    position: relative;
+    right: 164px;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: cursive;
+
+}
+.forgotinputform{
+    width: 45%;
+    height: 40%;
+    padding: 17px;
+    border-radius: 25px;
+    background: rgba(128, 128, 128, 0.171);
+    border: none;
+    display: flex;
+}
+.forgotsubmit{
+    margin-top: 20px;
+    width: 13%;
+    padding: 7px;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, #4096E3,#003973)  ;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    border: none;
+    text-align: center;
+}
+.forgotsubmit:hover{
+    cursor: pointer;
+    border: #4096E3 2px solid;
+    background: white;
+    color:#4096E3;
+}
+.inputinline{
+    outline: 0;
+    border: 0;
+    background: transparent;
+    width: 100%;
+}
+.iconbotunforgot{
+    border: none;
+    outline: 0;
+    padding: 0 10px;
+    background: transparent;
+    font-size: 21px;
+    
+}
+.forgoterr{
+    margin-top: 65px;
+    background-color: rgba(255, 0, 0, 0.699);
+    padding: 10px;
+    color: white;
+    font-size: 19px;
+    font-weight: 500;
+    width: 98%;
+}
+       /* media */
+@media screen and (min-width :1024px)     and      (max-width : 1250px){
+    .forgotimg{
+display: none;
+    }
+    .forgotinput{
+        width: 100%;
+        align-self: self-start;
+    }
+.forgotTitle{
+   font-size: 50px;
+}
+.forgotLogo{
+    height: 20%;
+    width: 20%;
+
+}
+.labelforgot{
+    right: 190px;
+}
+}
+@media screen and (min-width :1250px)     and      (max-width : 1300px){
+    .labelforgot{
+        right: 130px;
+    }
+    .forgotimg{
+        width: 35%;
+    }
+}
+@media screen and (max-width : 1023px){
+    .forgotimg{
+        display: none;
+            }
+            .forgotinput{
+                width: 100%;
+                align-self: self-start;
+            }
+        .forgotTitle{
+           font-size: 35px;
+           padding: 120px 0px 10px 30px;
+        }
+        .forgotLogo{
+            height: 15%;
+            width: 15%;
+            padding: 120px 0px 50px 100px;
+        
+        }
+        .labelforgot{
+            right: 110px;
+        }
+}
+@media screen and (min-width :794px)     and      (max-width : 1024px){
+    .labelforgot{
+        right: 140px;
+    }
+
+}
+@media screen and (max-width : 641px){
+    .forgotLogo{
+        height: 16%;
+        width: 16%;
+        padding: 135px 0px 50px 100px;
+    }}

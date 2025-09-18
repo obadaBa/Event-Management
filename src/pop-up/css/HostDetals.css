@@ -1,0 +1,141 @@
+.btnClicke{
+    margin-left: 50px;
+    margin-top: 40px; 
+    padding: 9px 0px 9px 0px; 
+    width: 80%;
+    text-align: center;
+    border-radius: 25px;
+    background: #ff007b3f;
+    border: none;
+    font-size: 29px;
+    color: #ff007b;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+   
+}
+.Line{
+    width: 3px;
+    height: 80%;
+    background: rgba(128, 128, 128, 0.171);
+    margin-top: 30px;
+    margin-left: 50px;
+  
+}
+.boadyHost{
+    height: 100%;
+    width: 100%;
+    display: flex;
+   
+}
+.buttonsUser{
+    display: flex;
+    height: 83%;
+    scrollbar-width: none;
+    width: 30%;
+    overflow-y: auto;
+    flex-direction: column; 
+    text-align: center;
+}
+.GroupDetals2{
+    display: block;
+    width: 70%;
+    height: 80%;
+   overflow-y: auto;
+   scrollbar-width: none;
+}
+.comentContainer{
+    display: flex;
+    width: 97%;
+    height: 25%;
+    margin-left: 30px;
+    margin-top: 39px;
+    position: relative;
+}
+.ComentImg{
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+}
+.nameComentContainer{
+    display: block;
+    margin-left: 10px;
+    margin-top:10px ;
+
+}
+.nameComent{
+    font-family: "Oleo Script", system-ui;
+    font-weight: 600;
+    font-style: normal;
+}
+.coment{
+    font-family: "Oleo Script", system-ui;
+    font-style: normal;
+   font-size: 20px;
+   color:rgba(128, 128, 128, 0.823) ;
+   width: 20%;
+   margin-left: 10px;
+   
+  
+}
+.rating{
+    position: absolute;
+    display: flex;
+    width: 30%;
+    height: 20%;
+    right: 20px;
+    margin-top: 10px;
+}
+.emptyStar{
+    font-size: 40px;
+    color: gold;
+}
+.date{
+    position: absolute;
+    right: 57px;
+    margin-top: 56px;
+    font-size: 23px;
+    font-family: "Oleo Script", system-ui;
+    font-style: normal;
+    color: gray;
+}
+.btnDeleat{
+    position: absolute;
+    right: 57px;
+    background:rgba(255, 68, 0, 0.962);
+    color: white;
+    padding: 7px 26px 7px 26px;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+    margin-top:94px ;
+    font-size: 17px;
+
+}
+.btnDownhost{
+    margin-top: 50px;  
+    font-size: 30px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    color: gray;
+    border: none;
+    background: transparent;
+     transition: 1s;
+}
+.btnDownhost:hover{
+    margin-left: 16px;
+    margin-top: 40px; 
+    padding: 9px 0px 9px 0px; 
+    width: 80%;
+    text-align: center;
+    border-radius: 25px;
+    background: #ff007b3f;
+    border: none;
+    font-size: 29px;
+    color: #ff007b;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    cursor: pointer;
+}

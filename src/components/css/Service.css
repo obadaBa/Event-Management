@@ -1,0 +1,51 @@
+.Service{
+    
+    width: 100%;
+    background: white;
+    margin-top: 17%;
+    border-radius: 20px;
+    border: 1px  solid;
+}
+.ServiceTitle{
+padding: 10px 12px 0px 12px;
+font-weight: bold;
+font-size: 18px;
+transition: 1.2s;
+ font-family: cursive; 
+}
+.iconService{
+    padding: 6px 18px;
+    font-size: 35px;
+    transition: 1.2s;
+}
+.ServiceCount{
+    padding: 10px 17px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.Service:hover{
+    .iconService{
+        transform: rotate(360deg);
+    }
+    .ServiceTitle{
+      
+        letter-spacing: 2px;
+       
+    }
+}
+.firstBorder{
+    border: 1.6px solid #24aefc;
+}
+.secondeBorder{
+    border: 1.6px solid #3b4856;
+
+}
+.thirdBorder{
+    border: 1.6px solid #9eadbd;
+}
+.forthBorder{
+    border: 1.6px solid #f081b5;
+}
+.fifthBorder{
+    border: 1.6px solid #b64c80;
+}

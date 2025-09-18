@@ -1,0 +1,165 @@
+
+
+.profile_add_form {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0px 0px;
+}
+
+.profile_add_formA {
+    height: 100%;
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 20px;
+}
+
+.profile_add_formA_header{
+    color: #2d62ed;
+    margin-top: 20px;
+}
+
+.profile_add_formL {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    margin-top: 20px;
+}
+
+
+.profile_add_formR {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    margin-top: 20px;
+}
+
+
+.profile_add_form_group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.profile_add_form_group-inline {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.profile_add_form_group-inline .profile_add_form_group,
+.save-button-inline {
+    width: 48%;
+}
+
+.profile_add_form_group_label {
+    font-size: 24px;
+    color: #4A4B5E;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.profile_add_form_group_input,
+.profile_add_form_group_select {
+    padding: 10px;
+    background-color: #F5F5F5;
+    color: #B8B8B8;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+}
+
+.profile_add_form_group_input_file1 {
+    padding: 10px;
+    background-color: #F5F5F5;
+    color: #B8B8B8;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+}
+
+.profile_add_form_group_input::placeholder,
+.profile_add_form_group_select::placeholder {
+    color: #B8B8B8;
+    opacity: 1;
+}
+
+.profile_add_form_group_input_file_container {
+    position: relative;
+    display: inline-block;
+}
+
+.profile_add_form_group_input_file_file {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    opacity: 0;
+    cursor: pointer;
+    width: 100%;
+}
+
+.profile_add_form_group_input_file1 {
+    display: flex;
+    align-items: center;
+}
+
+.profile_add_form_group_input_file1::before {
+    content: "enter admin profile_add picture...";
+    color: #B8B8B8;
+}
+
+.profile_add_form_group_input_file_icon {
+    margin-left: auto;
+    margin-right: 0;
+    display: flex;
+    border-radius: 30px;
+    background-color: white;
+    align-items: center;
+    font-size: 18px;
+    color: #666;
+}
+
+.profile_add_form_group_input_file_icon_container {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.profile_add_form_group_hr {
+    margin-top: 10px;
+    border: none;
+    height: 1px;
+    background-color: #4A4B5E;
+}
+
+.profile_add_form_group_btn {
+    display: flex;
+    flex: 1;
+    margin-bottom: 20px;
+    align-items: end;
+    justify-content: center;
+}
+
+.profile_add_form_group_btn_save {
+    width: 150px;
+    padding: 5px 20px;
+    border-radius: 20px;
+    border: none;
+    color: #2d62ed;
+    background-color: white;
+    border: 1px #2d62ed solid;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 1s;
+}
+
+.profile_add_form_group_btn_save:hover {
+    color: #ffffff;
+    background-color: #2d62ed;
+}

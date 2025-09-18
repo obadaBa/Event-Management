@@ -1,0 +1,110 @@
+.FeedbackContainer{
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.153);
+    backdrop-filter: blur(10px);
+    top: 0;
+    left: 0;
+    z-index: 2;
+    opacity: 0;
+    animation: enter 2s ease-in-out 1 forwards  ;
+}
+
+.ContentFeedback{
+    background: white;
+    height: 85%;
+    width: 75%;
+    border-radius: 50px;
+    animation: enter 1s ease-in-out 1 forwards  ;
+    opacity: 0;
+}
+@keyframes enter {
+    from{
+        opacity: 0,3;
+        }
+        to{
+         opacity: 1;
+        }
+    }
+.TitleFeedbackContainer{
+    display: block;
+    height: 10%;
+    width: 100%;
+    margin-top: 30px;
+}
+.TitleFeed{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+.backIcon{
+    position: absolute;
+    left:  220px;
+    font-size: 50px;
+    color: hsl(331, 100%, 50%);
+    font-weight:lighter;
+    padding: auto;
+}
+.FeedLine{
+    margin-top: 10px;
+    width: 100%;
+    height: 5px;
+    background: rgba(128, 128, 128, 0.171);
+}
+.backIcon:hover{
+    color: black;
+}
+.Titletext{
+    color: #ff007b;
+    font-size: 35px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+    padding: auto;
+    
+
+}
+.descriptionFed{
+    margin-top: 30px;
+    margin-left: 44px;
+    margin-bottom: 10px;
+    font-family: "Oleo Script", system-ui;
+  font-weight:700 ;
+  font-style: normal;
+   color: rgb(128, 128, 128);
+}
+.GroupFeed3{
+    height: 100%;
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+}
+.Host{
+    display: inline-block;
+    height: 80%;
+    width: 23%;
+    margin-left: 30px;
+}
+.ImgHost{
+    height: 70%;
+    width: 100%;
+    padding: 0;
+}
+.NameHost{
+    font-size: 20px;
+    margin-top: 0;
+    margin-left: 10px;
+}
+.DescHost{
+    margin-left: 2px;
+    color: gray;
+    display: flex;
+    align-items: center;
+}

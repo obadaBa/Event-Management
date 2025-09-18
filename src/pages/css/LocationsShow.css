@@ -1,0 +1,903 @@
+.LocationsShowContainer{
+    width: 100%;
+    height: 100vh;
+    background: #D3DEF9;
+    display: flex;
+}
+.LocationsShowPart1{
+    display: block;
+    width: 40%;
+    height: 100%;
+   
+}
+.LocationsShowHeader{
+    margin-top: 5px;
+    display: flex;
+    font-size: 20px;
+    width: 45%;
+    justify-content: space-evenly;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+ 
+}
+.BackSharp{
+    margin-top: 5px;
+    font-size: 50px;
+    font-weight: bold;
+    margin-right: 25px;
+}
+.LineHeaderLocationsShow{
+    width: 90%;
+    height: 2px;
+    background-color: white;
+    margin-top: 7px;
+}
+.bodypart1{
+    display: flex;
+    height: 100%;
+    width: 100%;
+   
+  
+}
+.navLocationsShow{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 91%;
+    width: 11%;
+    background: white;
+    margin-top: 7px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+}
+.ContainerIcon1{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #443391; 
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+}
+.ContainerIcon1:hover{
+    color: wheat;
+    background-color:#443391 ;
+    .contentIcon{
+        color: white;
+    }
+
+}
+.ContainerIcon2{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #3e5eab;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+}
+.ContainerIcon2:hover{
+    background-color:#3e5eab ;
+    .IconSolid1{
+        color: white;
+    }
+}
+.ContainerIcon3{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #1495cf;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+}
+.ContainerIcon3:hover{
+    background-color: #1495cf ;
+    .IconSolid2{
+        color: white;
+    }
+}
+.ContainerIcon4{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #60b246;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+}
+.ContainerIcon4:hover{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #60b246;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color:#60b246 ;
+    .IconSolid3{
+        color: white;
+    }
+}
+
+.ContainerIcon5{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f88d19;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+}
+.ContainerIcon5:hover{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f88d19;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color: #f88d19;
+    .IconSolid4{
+        color: white;
+    }
+}
+.ContainerIcon6{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f25427;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ContainerIcon6:hover{
+    background-color: #f25427;
+    .IconSolid5{
+        color: white;
+    }
+}
+.ContainerIcon7{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #a71e4a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+}
+.ContainerIcon7:hover{
+    background-color: #a71e4a;
+.IconSolid6{
+    color: white;
+}
+}
+.ContainerIcon8{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+}
+.ContainerIcon8:hover{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color: #7d3696;
+    .IconSolid7{
+        color: white;
+    }
+}
+.click1{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #443391; 
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color:#443391 ;
+    .contentIcon{
+        color: white;
+    }}
+    .click2{
+        background-color:#3e5eab ;
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        border: 1.9px solid #3e5eab;
+      display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: 1s;
+        .IconSolid1{
+            color: white;
+    }
+}
+.click3{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #1495cf;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color: #1495cf ;
+    .IconSolid2{
+        color: white;
+    }
+
+}
+.click4{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #60b246;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color:#60b246 ;
+    .IconSolid3{
+        color: white;
+    }
+}
+.click5{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f88d19;
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color: #f88d19;
+    .IconSolid4{
+        color: white;
+    }
+}
+.click6{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f25427;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f25427;
+    .IconSolid5{
+        color: white;
+    }
+}
+.click7{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #f25427;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f25427;
+    .IconSolid5{
+        color: white;
+    }
+}
+.click8{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 1.9px solid #7d3696;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 1s;
+    background-color: #7d3696;
+    .IconSolid7{
+        color: white;
+    }
+}
+
+.contentIcon{
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+  font-size: 20px;
+  color: #443391;
+}
+.IconSolid1{
+    font-size: 22px;
+    color: #3e5eab;
+}
+.IconSolid2{
+    font-size: 22px;
+   color:  #1495cf;
+}
+.IconSolid3{
+    font-size: 22px;
+    color: #60b246;
+}
+.IconSolid4{
+    font-size: 22px;
+    color: #f88d19;
+}
+.IconSolid5{
+    font-size: 22px;
+    color: #f25427;
+}
+.IconSolid6{
+    font-size: 25px;
+   color: #a71e4a;
+}
+.IconSolid7{
+    font-size: 22px;
+    color: #7d3696;
+}
+
+.InformationShowCardScroll{
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+   
+    
+}
+.InformationShowCard{
+    width: 88%;
+    height: 21%;
+    margin-left: 29px;
+    margin-top: 11px;
+    border-radius: 25px;
+    display: flex;
+    background-color: white;
+}
+.InformationShowCardPart1{
+    height: 100%;
+    width: 60%;
+   display: block;
+}
+.InformationShowCardTitle{
+    margin-left: 18px;
+    margin-top: 8px;
+    font-size: 25px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+}
+.InformationShowCardContnt{
+    margin-left: 18px;
+    margin-top: 3px;
+    display: flex;
+    font-size: 20px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: gray;
+}
+.GrMapLocation{
+    margin-right: 10px;
+    font-size: 19px;
+    margin-top: 2px;
+    
+
+}
+.TimeOpen{
+    color: rgb(36, 240, 36);
+    margin-left: 5px;
+}
+.TimeClosed{
+    margin-left: 5px;
+    color: red;
+}
+.InformationShowCardPart2{
+    height: 100%;
+    width: 40%;
+    position: relative;
+   
+}
+.mrl40{
+    margin-right: 50px;
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    top: 8px;
+    right: 27px;
+    font-size: 12px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+   color: gray;
+
+}
+.ImghostShow{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    font-size: 20px;
+}
+.count{
+    position: absolute;
+    width: 29%;
+    height: 13%;
+    border-radius: 10px;
+    background-color: white;
+    top: 7px;
+    right: 10px;
+    display: flex;
+    
+}
+.countContent{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 13px;
+}
+.RiGroupLine{
+    margin-right: 4px;
+    margin-left: 4px;
+}
+
+
+.LocationsShowPart2First{
+    width: 60%;
+    height: 100%;
+    background-color: white;
+ border-top-left-radius: 45px;
+ border-bottom-left-radius: 35px;
+ display: block;
+ position: relative;
+}
+.ImgLocationsShowPart2First{
+    height: 73%;
+    width: 70%;
+    margin-top: 40px;
+    margin-left: 170px;
+}
+.TitleLocationsShowPart2First{
+    margin-left: 239px;
+    margin-top: 20px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    color: #7257e9;
+}
+.addContainer{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.AddLocation{
+    display: flex;
+   padding: 4px 10px 4px 10px;
+    width: 68%;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 23px;
+    border-radius: 20px;
+    border: none;
+    background-color: #7257e9;
+    color: white;
+}
+.PlaceCount{
+    
+    margin-right: 160px;
+    margin-left: 10px;
+}
+/* part 2 *******************************************************************************/
+.GeneralInformatoinLocationTitle{
+    margin-left: 17px;
+    margin-top: 15px;
+    font-size: 30px;
+    color: #7257e9;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+}
+.GeneralInformatoinLocation{
+    display: flex;
+    height: 25%;
+    width: 93%;
+    margin-left: 18px;
+    margin-top: 10px;
+    border-radius: 25px;
+    background-color: rgba(128, 128, 128, 0.148);
+}
+.GeneralInformatoinLocationContentpart1{
+height: 100%;
+width: 50%;
+display: block;
+
+}
+.mf{
+    margin-left: 10px;
+    color: gray;
+   
+}
+.sz{
+    font-size: 30px;
+}
+.GeneralInformatoinLocationContentpart1Governote{
+    display: flex;
+     margin-left: 20px;
+     font-size: 25px;
+     margin-top: 10px;
+     font-family: "Oleo Script", system-ui;
+     font-weight: bold;
+     font-style: normal;
+     width: 420px;
+     overflow-x: scroll;
+  white-space: nowrap;
+    scrollbar-width: none;
+   
+     
+}
+.xp{
+    display: flex;
+    
+}
+.xpFlex{
+    width: 100%;
+    margin-left: 25px;
+    margin-top: 10px;
+    font-size: 25px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    justify-content: space-evenly;
+}
+.lineGeneralInformatoinLocationContentpart1{
+    height: 90%;
+    width: 2px;
+    background-color: gray;
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.GeneralInformatoinLocationContentpart2{
+    width: 45%;
+    height: 100%;
+    position: relative;
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.ImgNumber{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.Number{
+display: flex;
+height: 40px;
+width: 40px;
+border-radius: 50%;
+border: 2px solid black;
+align-items: center;
+justify-content: center;
+font-size: 25px;
+font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+    margin-left: 20px;
+
+}
+.ImghostShow2{
+   width: 70%;
+   border-radius: 25px;
+  
+}
+.Camera{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    height: 30px;
+    width: 30px;
+    font-size: 20px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+   color: gray;
+}
+.lineGeneralInformatoinLocationContentpart2{
+width: 100%;
+height: 5px;
+background-color: rgba(128, 128, 128, 0.148);
+margin-top: 20px;
+}
+.DetailsLocationFirst{
+    display: block;
+    width: 100%;
+    height: 30%;
+    
+}
+.Edait{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.BtnEdait{
+    margin-right: 40px;
+    width: 90px;
+    height: 30px;
+    border-radius: 16px;
+    font-size: 18px;
+    font-family: "Oleo Script", system-ui;
+    font-weight: bold;
+    font-style: normal;
+}
+.DetailsInformatoinLocationTitle{
+    margin-top: 10px;
+    margin-left:17px;
+    font-size: 30px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: #7257e9;
+}
+.DetalsContent{
+    display: flex;
+    width: 100%;
+    height: 90%;
+   
+}
+.DetalsFile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 20%;
+  
+}
+.BsPersonVcardFill{
+    font-size: 48px;
+    color: blue;
+    margin-top: 17px;
+}
+.NameValue{
+    margin-top: 15px;
+    font-size: 25px;
+font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: gray;
+  border: none;
+  outline: none;
+  width: 129px;
+  overflow-x: scroll;
+  white-space: nowrap;
+    scrollbar-width: none;
+    text-align: center;
+}
+.TitleFile{
+    font-size: 30px;
+    margin-top: 10px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: #4a4b5e;
+}
+.lineDetals{
+    height: 75%;
+    width: 4px;
+    background-color: rgba(128, 128, 128, 0.249);
+    margin-left: 6px;
+}
+.mt{
+    margin-top: 0px;
+}
+.ContactInformation{
+    height: 30%;
+    width: 100%;
+    display: flex
+}
+.Information{
+    height: 60%;
+    width: 900px;
+    margin-left: 15px;
+    border-radius: 18px;
+    background-color:rgba(128, 128, 128, 0.148) ;
+    display: flex;
+    margin-top: 10px;
+}
+.OwnerNameContact{
+    height: 100%;
+    width: 160px;
+   border: 2px solid black;
+   border-radius: 25px;
+   display: block;
+}
+.NameContact{
+    margin-left: 40px;
+    margin-top: 10px;
+    font-size: 29px;
+    font-family: "Oleo Script", system-ui;
+  font-weight: bold;
+  font-style: normal;
+  color: #4a4b5e;
+}
+    .LineContact{
+       width:  65%;
+        height: 3px;
+        margin-left: 20px;
+        background-color: gray;
+
+    }
+    .LineContact1{
+        width:  390px;
+         height: 3px;
+         margin-left: 20px;
+         background-color: gray;
+ 
+     }
+   
+    .StayleName{
+        text-align: center;
+        font-family: "Oleo Script", system-ui;
+       font-weight: bold;
+        font-style: normal;
+        font-size: 20px;
+        color: gray;
+    }
+    .mt10{
+        margin-top: 10px;
+    }
+    .EmailContact{
+        display: flex;
+        width: 75%;
+        height: 50%;
+        align-items: center;
+    
+    }
+    .EmailContact1{
+        display: flex;
+        width: 95%;
+        height: 50%;
+        align-items: center;
+    
+    }
+    .EmaileTitle{
+        font-family: "Oleo Script", system-ui;
+        font-weight: bold;
+         font-style: normal;
+         font-size: 27px;
+         margin-left: 40px;
+         color: #4a4b5e ;
+    }
+    .EmaileTitle1{
+        font-family: "Oleo Script", system-ui;
+        font-weight: bold;
+         font-style: normal;
+         font-size: 27px;
+         margin-left: 40px;
+         color: #4a4b5e ;
+         overflow-x: scroll;
+  white-space: nowrap;
+    scrollbar-width: none;
+
+    }
+    .EmaileTitle2{
+        font-family: "Oleo Script", system-ui;
+        font-weight: bold;
+         font-style: normal;
+         font-size: 27px;
+         margin-left: 42px;
+         color: #4a4b5e ;
+    }
+    .colorGray{
+        color: gray;
+    }
+    .Flag{
+        height: 50%;
+        margin-left: 50px;
+        border-radius: 22px;
+
+    }
+    .btns{
+        height: 100%;
+        width: 250px;
+        display: flex;
+        flex-direction: column;
+        
+    }
+    .BtnControll{
+        margin-left: 22px;
+        margin-top: 14px;
+        padding: 2px;
+        border-radius: 15px;
+        width: 77%;
+        font-size: 20px;
+        font-family: "Oleo Script", system-ui;
+        font-weight: bold;
+         font-style: normal;
+    }
+    .red{
+        border: solid 2px #dd6a6a;
+        background-color: white;
+        color: #dd6a6a;
+    }
+    .gerrn{
+        border: solid 2px #79c2d6;
+        background-color: white;
+        color: #79c2d6;
+    }
+   /*  .red{
+        border: solid 2px red;
+        background-color: white;
+        color: red;
+    } */
+    .add{
+        border: solid 2px #7a84f7;
+        background-color: white;
+        color: #7a84f7;
+    }
+    .mlf50{
+        margin-left: 40px;
+        
+        height: 2px;
+        background-color: #dfdfdf;
+        overflow: hidden;
+    }
+    .errLocation{
+    display: flex;
+    align-items: center;
+    margin-top: 0px;
+    background-color: rgb(255, 0, 0);
+    padding: 10px;
+    color: white;
+    font-size: 19px;
+    font-weight: 500;
+    width: 99%;
+    height: 32px;
+    position: absolute;
+    z-index: 2;
+    border-top-left-radius: 40px;
+    margin-left: 1px;
+    }
+    .green{
+    background-color: green;
+    display: flex;
+    align-items: center;
+    margin-top: 0px;
+    padding: 10px;
+    color: white;
+    font-size: 19px;
+    font-weight: 500;
+    width: 99%;
+    height: 32px;
+    position: absolute;
+    z-index: 2;
+    border-top-left-radius: 40px;
+    margin-left: 1px;
+        
+    }

@@ -1,0 +1,181 @@
+.Logincontainer{
+    height: 100vh;
+    width: 100vw;
+    background:linear-gradient(to right,#003973,#4096E3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Logincontent{
+    height: 80%;
+    width: 85%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.226) 10px 10px 10px;
+    
+}
+.Logininput{
+    width: 70%;
+    height: 100%;
+    align-self: self-start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.Loginimg{
+    height: 100%;
+    align-self: flex-end;
+}
+.LoginGroup1{
+    height: 80%;
+    width: 60%;
+    display: block;
+    margin-right: 100px;
+    
+}
+.LoginHeader{
+    width: 100%;
+    text-align: center;
+    font-family: -moz-initial;
+    font-size: 50px;
+    font-weight: bold;
+    color: #003973;
+    margin-top: 4px;
+}
+.LoginForm{
+    height: 85%;
+    width: 100%;
+    margin-top: 50px;
+    display: block;
+    
+
+}
+.InputContainer{
+    width: 80%;
+    height: 12%;
+    margin-left: 50px;
+    margin-bottom: 30px;
+    border-radius: 25px;
+    background: rgba(128, 128, 128, 0.171);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.InputLoginForm{
+    outline: 0;
+    border: 0;
+    background: transparent;
+    width: 100%;
+    padding-left: 18px;
+}
+.IconEmailInputLogin{
+  
+    padding: 0 20px;
+   
+    font-size: 21px;
+}
+.LoginLabel{
+    margin-left: 70px;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-family: cursive;
+
+}
+.InputContainer2{
+    width: 80%;
+    height: 12%;
+    margin-left: 50px;
+    margin-bottom: 5px;
+    border-radius: 25px;
+    background: rgba(128, 128, 128, 0.171);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ForgotLink{
+    width: 100%;
+    text-decoration: none;
+    position: relative;
+    left: 330px;
+    color: rgba(0, 0, 255, 0.66);
+}
+.LogInSubmit{
+    width: 22%;
+    padding: 7px;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, #4096E3,#003973)  ;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    border: none;
+    text-align: center;
+    margin-left: 35%;
+    margin-bottom: 15px;
+}
+.LogInSubmit:hover{
+    cursor: pointer;
+    border: #4096E3 2px solid;
+    background: white;
+    color:#4096E3;
+}
+.OrLine{
+    margin-top: 30px;
+    margin-left: 26%;
+    width: 18%;
+    background: gray;
+    height: 2px;
+}
+.or{
+    margin-top: 20px;
+    margin-left: 5px;
+    margin-right: 7px;
+}
+.OrLine2{
+    margin-top: 30px;
+    width: 18%;
+    background: gray;
+    height: 2px;
+
+}
+.LoginGoogle{
+    display: flex;
+}
+.GoogleLogo{
+    height: 30px;
+    width: 30px;
+    margin-left: 30%;
+}
+.GoogleText{
+    padding-left: 10px;
+    padding-top: 5px;
+}
+.LoginGroup2{
+    width: 19%;
+    height: 70%;
+    margin-right: 0px;
+    margin-top: 60px;
+    margin-left: 0;
+}
+.LoginGoogle:hover{
+    cursor: pointer;
+}
+.LoginErr{
+    width: 55%;
+    height: 40px;
+    background: red;
+    position: absolute;
+    left:6.8%;
+    margin-top: 33px;
+    color: white;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+  
+}
+   
+

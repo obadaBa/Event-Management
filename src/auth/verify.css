@@ -1,0 +1,232 @@
+.verifycontainer{
+    height: 100vh;
+    width: 100vw;
+    background:linear-gradient(to right,#003973,#4096E3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.verifycontent{
+    height: 80%;
+    width: 85%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.226) 10px 10px 10px;
+    
+}
+.verifyinput{
+    width: 70%;
+    align-self: self-start;
+   
+}
+.VerifyTitle{
+    font-family:-moz-initial ;
+    font-size: 40px;
+    font-weight: bold;
+    color: #003973;
+    padding: 120px 0px 10px 30px;
+    position: relative;
+
+}
+.VerifyLogo{
+    padding: 100px 0px 50px 150px;
+    height: 20%;
+    width: 20%;
+    
+
+}
+.verifyimg{
+    height: 100%;
+    align-self: flex-end;
+}
+.verifyformcontent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.verifyform{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.vreifyinputform{
+    width: 3%;
+    padding: 27px 25px;
+    border-radius: 25px;
+    margin: 10px;
+    background: rgba(128, 128, 128, 0.171);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: larger;
+    text-align: center;
+}
+.VerifyLable{
+position: relative;
+right: 23%;
+padding: 5px;
+font-size: 20px;
+font-weight: 700;
+color: grey;
+letter-spacing: 1px;
+
+}
+.vreifyerr{
+    margin-top: 75px;
+    background-color: rgba(255, 0, 0, 0.699);
+    padding: 10px;
+  
+    color: white;
+    font-size: 19px;
+    font-weight: 500;
+    width: 98%;
+}
+input[type = 'number']::-webkit-inner-spin-button,input[type='number']::-webkit-outer-spin-button{
+    -webkit-appearance: none;
+}
+.Verifysubmit{
+    margin-top: 20px;
+    width: 13%;
+    padding: 7px;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, #4096E3,#003973)  ;
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+    border: none;
+    text-align: center;
+}
+.Verifysubmit:hover{
+    cursor: pointer;
+    border: #4096E3 2px solid;
+    background: white;
+    color:#4096E3;
+}
+/* media */
+
+@media screen and (min-width :1250px)     and      (max-width : 1300px){
+    .VerifyLable{
+        right: 200px;
+    }
+    .verifyimg{
+        width: 35%;
+    }}
+    @media screen and (min-width :1068px)     and      (max-width : 1251px){
+        .verifyimg{
+            display: none;
+        }
+        .VerifyLogo{
+            padding: 100px 0px 50px 110px;
+            height: 20%;
+            width: 20%;
+            
+        
+        }
+    }
+    @media screen     and      (max-width : 1068px){
+        .verifyimg{
+            display: none;
+        }
+        .VerifyLogo{
+            padding: 100px 0px 50px 40px;
+            height: 20%;
+            width: 20%;
+            
+        
+        }
+        .VerifyLable{
+            right: 180px;
+        }
+    }
+    @media screen     and      (max-width : 805px){
+        .VerifyTitle{
+            font-family:-moz-initial ;
+            font-size: 30px;
+            font-weight: bold;
+            color: #003973;
+            padding: 120px 0px 10px 30px;
+            position: relative;
+        
+        }
+        .Verifysubmit{
+            width: 15%;
+
+        }
+        .VerifyLable{
+            right: 160px;
+        }
+        .vreifyinputform{
+            width: 7%;
+            padding: 27px 15px;
+            border-radius: 25px;
+            margin: 10px;
+            background: rgba(128, 128, 128, 0.171);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: larger;
+            text-align: center;
+        }
+
+
+    }
+    @media screen     and      (max-width : 761px){
+        .VerifyLable{
+            right: 140px;
+        }
+
+    }
+    @media screen and (min-width :1078px)     and      (max-width : 1248px){
+        .VerifyLable{
+            right: 200px;
+        }
+    }
+    @media screen     and      (max-width : 712px){
+        .VerifyLogo{
+            padding: 100px 0px 10px 1px;
+            height: 30%;
+            width: 30%;
+            
+        
+        }
+        .VerifyTitle{
+            font-family:-moz-initial ;
+            font-size: 20px;
+            font-weight: bold;
+            color: #003973;
+            padding: 120px 0px 10px 30px;
+            position: relative;
+        
+        }
+        .VerifyLable{
+            margin-top: 100px;
+        }
+        .vreifyinputform{
+            width: 7%;
+            padding: 17px 5px;
+            border-radius: 25px;
+            margin: 10px;
+            background: rgba(128, 128, 128, 0.171);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: larger;
+            text-align: center;
+        }
+        .Verifysubmit{
+            width: 20%;
+
+        }
+        .VerifyLable{
+            right: 90px;
+        }
+    }

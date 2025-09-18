@@ -1,0 +1,205 @@
+.drink_add_new {
+    width: 60%;
+    height: 65%;
+    background-color: white;
+    border-radius: 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.drink_add_new_header {
+    width: 100%;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 5px solid #F5F5F5;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_header_back_btn {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 0px 0px 0px 5px;
+    color: #2d62ed;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_header_h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    color: #2d62ed;
+    margin: 0;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_formL,
+.drink_add_new_formR {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group-inline {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group-inline .drink_add_new_form_group,
+.save-button-inline {
+    width: 48%;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_label {
+    font-size: 24px;
+    color: #4A4B5E;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_label_redmsg {
+    margin-left: 40%;
+    font-size: 18px;
+    color: #DD6A6A;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input,
+.drink_add_new_form_group_select {
+    appearance: none;
+    padding: 10px;
+    background-color: #F5F5F5;
+    color: #B8B8B8;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input_file1 {
+    padding: 10px;
+    background-color: #F5F5F5;
+    color: #B8B8B8;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input::placeholder,
+.drink_add_new_form_group_select::placeholder {
+    color: #B8B8B8;
+    opacity: 1;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input_file_container {
+    position: relative;
+    display: inline-block;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input_file_file {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    opacity: 0;
+    cursor: pointer;
+    width: 100%;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input_file1 {
+    display: flex;
+    align-items: center;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input_file1::before {
+    content: "enter your picture path...";
+    color: #B8B8B8;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input_file_icon {
+    margin-left: auto;
+    margin-right: 0;
+    display: flex;
+    border-radius: 30px;
+    background-color: white;
+    align-items: center;
+    font-size: 18px;
+    color: #666;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_input_file_icon_container {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_hr {
+    border: none;
+    height: 1px;
+    background-color: #4A4B5E;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_btn {
+    display: flex;
+    flex: 1;
+    margin-bottom: 20px;
+    align-items: end;
+    justify-content: end;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_btn_save {
+    width: 150px;
+    padding: 5px 20px;
+    border-radius: 20px;
+    border: none;
+    color: #2d62ed;
+    background-color: white;
+    border: 1px #2d62ed solid;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: "Oleo Script", system-ui;
+}
+
+.drink_add_new_form_group_btn_save:hover {
+    color: #ffffff;
+    background-color: #2d62ed;
+}

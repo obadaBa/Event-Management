@@ -1,0 +1,134 @@
+.profile_wallet_form {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0px 0px;
+}
+
+.profile_wallet_formA {
+    height: 100%;
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 20px;
+}
+
+.profile_wallet_formA_header {
+    color: #2d62ed;
+    margin-top: 20px;
+}
+
+.profile_wallet_formL {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 58%;
+    margin-top: 20px;
+}
+
+.profile_wallet_formR {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 38%;
+    height: 100%;
+    margin-top: 20px;
+}
+
+.profile_wallet_p_container {
+    height: 100%;
+    width: 70%;
+    border-radius: 40px;
+    border: solid 5px #2d62ed;
+    background-color: #F5F5F5;
+    translate: 0 -10%;
+    margin-left: 40px;
+}
+
+.profile_wallet_p_container_h2 {
+    color: #2d62ed;
+    padding: 20px 20px 10px 20px;
+    text-align: center;
+}
+
+.profile_wallet_p_container_h3 {
+    color: #B8B8B8;
+    padding: 0px 20px 20px 20px;
+    font-size: 20px;
+}
+
+.profile_wallet_form_group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.profile_wallet_form_group-inline {
+    display: flex;
+    justify-content: flex-start;
+    gap: 85px;
+}
+
+.profile_wallet_form_group_label {
+    font-size: 24px;
+    color: #4A4B5E;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.profile_wallet_form_group_input,
+.profile_wallet_form_group_select {
+    padding: 10px;
+    background-color: #F5F5F5;
+    color: #B8B8B8;
+    border-radius: 20px;
+    border: none;
+    font-size: 20px;
+}
+
+.profile_wallet_form_group_input::placeholder {
+    color: #B8B8B8;
+}
+
+.profile_wallet_form_group_select::placeholder {
+    color: #B8B8B8;
+
+}
+
+.profile_wallet_form_group_select {
+    width: 180px;
+}
+
+.profile_wallet_form_group_hr {
+    margin: 10px 0px 20px 0px;
+    border: none;
+    height: 1px;
+    background-color: #4A4B5E;
+}
+
+.profile_wallet_form_group_btn {
+    display: flex;
+    flex: 1;
+    margin-bottom: 20px;
+    align-items: end;
+    justify-content: center;
+}
+
+.profile_wallet_form_group_btn_save {
+    width: 150px;
+    padding: 5px 20px;
+    border-radius: 20px;
+    border: none;
+    color: #2d62ed;
+    background-color: white;
+    border: 1px #2d62ed solid;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 1s;
+}
+
+.profile_wallet_form_group_btn_save:hover {
+    color: #ffffff;
+    background-color: #2d62ed;
+}
